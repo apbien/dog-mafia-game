@@ -1,0 +1,17 @@
+[Will interact with bags of money/coins/treasury stuff]
+Will: Woah! This was a lot more than I expected... Still, better hurry and bring it all back before Al Corgione gets impatient.
+[If you can, make the treasury disappear. Now it shows up in the inventory as quest item.]
+Will: Hold on... What're these? (looks at papers on the desk)
+Will: Seems to me as if they're confidential! Someone must've left in a hurry because some of the pages are missing. Hopefully they don't mind if I look! 
+Will: ...
+Will: ...
+Will: These... these pictures. They're all pictures of dogs that have gone missing over the past few years. But why would Wal-bark carry this information around?
+Will: But this picture...
+Will: She looks quite familiar somehow...
+
+???: !!!
+???: Who's down here?!
+???: Hah! Seems like the rumors are true! Looks to me as if that mafia gang's finally recruited themselves a dog who's not a total nitwit.
+Spikey: Unfortunately for you, Spikey here's got orders from Wal-bark to eliminate any intruder on them here premises. And judging by your character, that won't be a problem at all.
+
+[Fight begins]

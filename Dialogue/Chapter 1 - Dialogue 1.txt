@@ -1,0 +1,25 @@
+Will: What? What happened... 
+Will: YOU! You're the one who dognapped me! Where am I?
+???: Relax, relax. The name's Tiny.
+Will: Ti--Tiny? You? ... Tiny... Are--are you sure?
+Tiny: Don't get testy with me, pipsqueak! For now, I'm gonna unties ya. But don't try makin' a run for it. You's is part of the family now, and anyone who tries to leave the family don't live to tell another tale.
+Will: (Well, there goes my escape plan... But these new clothes... I didn't have them on before.)
+Tiny: What's the mattuh? Why aren't ya movin?
+Will: You still have me tied up!
+Tiny: Did ya even try using W,A,S,D? Since you's a little slow on that too, come to me and press SPACEBAR when you's is ready to talk.
+
+
+[Player presses SPACEBAR]
+Tiny: It's time for ya to talk to da boss. He's a ruthless honcho with no remorse. Stronger than me and the smartest guy I know. So try ya's best not to piss him off.
+[Player receives tied up ropes to start the next dialogue scene. He cannot progress until he talks to Tiny to receive this.]
+
+[Player presses SPACEBAR]
+???: Good, you're awake, Will.
+Will: How do you know my name?!
+???: Why wouldn't I know your name? I'm Al Corgione, head of the largest mafia syndicate in New Bork City. 
+Al Corgione: Lookie here, the new competition is in town to run me outta business and hand me ova to the Pawlice, so we need ya skills in stealing to put a stop to Wal-bark.
+Will: What's in it for me?
+Al Corgione: One, we won't feed ya to the fishes. Two, we'll feed ya. And three, we'll provide ya with a roof ova your head and the clothes you currently got on ya back. Now go talk to Tiny, he's got a request for ya to break ya into family.
+[Tied up rope is removed from inventory and Will now has a Verbal Request Note 1 to start Tiny's next dialogue]
+
+[Begin the scenes as our demo]
